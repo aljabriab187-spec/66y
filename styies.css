@@ -1,0 +1,265 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom, #f0f4f8, #dbe9f4);
+  color: #333;
+}
+header {
+  background-color: #0077b6;
+  color: white;
+  padding: 2rem;
+  text-align: center;
+}
+.card {
+  background-color: white;
+  padding: 1.5rem;
+  margin: 1rem 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #023e8a;
+  color: white;
+}
+@media (max-width: 600px) {
+  header, section, footer {
+    padding: 1rem;
+  }
+}
+a {
+  color: #0077b6;
+  text-decoration: none;
+  font-weight: bold;
+}
+a:hover {
+  text-decoration: underline;
+}
+.card, a {
+  transition: all 0.3s ease-in-out;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+a {
+  color: #0077b6;
+  text-decoration: none;
+  font-weight: bold;
+}
+a:hover {
+  color: #023e8a;
+  text-decoration: underline;
+}
+button {
+  background-color: #0077b6;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+button:hover {
+  background-color: #023e8a;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.gallery img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+.gallery img:hover {
+  transform: scale(1.05);
+}
+form input, form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: inherit;
+}
+form button {
+  margin-top: 1rem;
+}
+body {
+  background-color: white;
+  color: black;
+  transition: all 0.3s ease;
+}
+
+#dark-mode-toggle {
+  display: none;
+}
+
+#dark-mode-toggle:checked ~ .content {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+label {
+  cursor: pointer;
+  padding: 10px;
+  display: inline-block;
+  background-color: #eee;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.splash {
+  text-align: center;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+.enter-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  background-color: #ffffff;
+  color: #2c5364;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.enter-btn:hover {
+  background-color: #ddd;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at center, #1e1e2f, #0f0f1a);
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-image: url('https://www.transparenttextures.com/patterns/black-linen.png'); /* نسيج خفيف */
+}
+      body {
+      margin: 0;
+      height: 100vh;
+      display: grid;
+      grid-template-areas:
+        "header header"
+        "left right";
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: auto 1fr;
+      background: #f0f0f0;
+      font-family: sans-serif;
+    }
+
+    h1 {
+      grid-area: header;
+      background: #4facfe;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    p {
+      grid-area: left;
+  background: #fff;
+      padding: 20px;
+      margin: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .box {
+      grid-area: right;
+      background: #e0e0e0;
+   margin: 20px;
+      padding: 20px;
+    }
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 40px;
+}
+
+h1 {
+  flex: 1;
+  margin-right: 20px;
+}
+
+p {
+  flex: 1;
+  margin-left: 20px;
+}
+ footer {
+    background: linear-gradient(to right, #203a43, #2c5364);
+    color: #fff;
+    padding: 30px 0;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+  }
+
+  .footer-container {
+    max-width: 800px;
+    margin: auto;
+  }
+
+  .social-icons {
+    margin-top: 15px;
+  }
+
+   footer {
+    background: linear-gradient(to right, #203a43, #2c5364);
+    color: #fff;
+    padding: 30px 0;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+  }
+
+  .footer-container {
+    max-width: 800px;
+    margin: auto;
+  }
+
+  .social-icons {
+    margin-top: 15px;
+  }
+
+  .social-icons a {
+    margin: 0 10px;
+    display: inline-block;
+    transition: transform 0.3s ease;
+ }
+
+  .social-icons img {
+    width: 30px;
+    height: 30px;
+    filter: brightness(0) invert(1);
+  }
+
+  .social-icons a:hover {
+    transform: scale(1.2);
+  }
+

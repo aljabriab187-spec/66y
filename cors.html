@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>كورس تعليمي</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f9f9f9;
+      padding: 20px;
+      direction: rtl;
+    }
+    .quiz-card {
+      background-color: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .question {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .options label {
+      display: block;
+      margin-bottom: 8px;
+      cursor: pointer;
+    }
+    .explanation {
+      margin-top: 10px;
+      color: #555;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>📚 كورس تعليمي بسيط</h1>
+
+  <div class="quiz-card">
+    <div class="question">ما هي عاصمة اليابان؟</div>
+    <div class="options">
+      <label><input type="radio" name="q1"> ناغويا</label>
+      <label><input type="radio" name="q1"> طوكيو  </label>
+      <label><input type="radio" name="q1"> أوساكا</label>
+      <label><input type="radio" name="q1"> كيوتو</label>
+    </div>
+    <div class="explanation">طوكيو هي عاصمة اليابان وأكبر مدنها، وتُعد مركزًا اقتصاديًا وثقافيًا عالميًا.</div>
+  </div>
+
+  <!-- كرر نفس البنية للأسئلة الأخرى -->
